@@ -1,18 +1,17 @@
-// --- 1. REFERENCIAS AL DOM ---
+//REFERENCIAS AL DOM
 const pantalla = document.getElementById("pantalla");
 const btnAC = document.getElementById("btn-ac");
 const btnIgual = document.getElementById("btn-igual");
 const botones = document.querySelectorAll(".teclat button[data-valor]");
 
-// Variable donde guardamos la expresión que escribe el usuario
+//Variable donde guardamos la expresión que escribe el usuario
 let expresion = "";
 
-// --- 2. FUNCIÓN DE LOG (interruptor) ---
+//FUNCIÓN DE LOG
 const ACTIVAR_LOG = true;
 
 /**
  * Muestra un mensaje en la consola si el interruptor está activo.
- * @param {string} texto
  */
 function log(texto) {
   if (ACTIVAR_LOG) {
